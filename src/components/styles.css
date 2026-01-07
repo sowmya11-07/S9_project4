@@ -1,0 +1,8 @@
+*{
+    background-color: rosybrown;
+}
+
+.head{
+    display: flex;
+    gap: 20px;
+}
